@@ -1,0 +1,31 @@
+# Secrets — NEVER commit these
+config.json
+.env
+*.credentials.json
+auth-profiles.json
+
+# Runtime state (per-user, not for sharing)
+sessions.json
+sessions.json.tmp
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Build artifacts
+*.egg-info/
+dist/
+build/

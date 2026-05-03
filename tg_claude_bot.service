@@ -1,0 +1,18 @@
+[Unit]
+Description=Telegram → Claude Code bot (Agent SDK backend)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Replace YOUR_USER and ABSOLUTE_PATH below
+User=YOUR_USER
+WorkingDirectory=/ABSOLUTE/PATH/TO/tg-claude-bot
+ExecStart=/ABSOLUTE/PATH/TO/tg-claude-bot/.venv/bin/python /ABSOLUTE/PATH/TO/tg-claude-bot/tg_claude_bot.py
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target

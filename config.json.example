@@ -1,0 +1,17 @@
+{
+  "_comment": "Copy this file to config.json and fill in your values. NEVER commit config.json.",
+
+  "bot_token": "REPLACE_WITH_YOUR_TELEGRAM_BOT_TOKEN_FROM_BOTFATHER",
+  "whitelist_user_ids": [123456789],
+
+  "session_timeout_seconds": 1800,
+
+  "claude_model": "claude-sonnet-4-6",
+  "claude_cwd": null,
+
+  "telegram_msg_max_chars": 4000,
+  "telegram_split_max_messages": 5,
+  "telegram_file_threshold_chars": 20000,
+
+  "logs_dir": "./logs"
+}
